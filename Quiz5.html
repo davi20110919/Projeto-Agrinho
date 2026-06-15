@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+</head>
+
+<body>
+    <div class="P">
+        <div class="T">5. Qual é o principal problema do desmatamento? </div>
+        <label class="R"><input type="radio" name="q1" value="0">A) Aumenta o número de árvores</label>
+        <label class="R"><input type="radio" name="q1" value="1">B) Diminui a biodiversidade e pode causar mudanças climáticas </label>
+        <label class="R"><input type="radio" name="q1" value="0">C) Deixa o ar mais limpo
+        </label>
+        <label class="R"><input type="radio" name="q1" value="0">D) Ajuda os animais a se locomoverem melhor</label>
+
+
+
+
+
+
+    </div>
+    <a href="Resultado.html"><button type="submit" class="Pr" onclick="proximaPagina()">finalizar</button></a>
+    <a href="inicio.html"><button  type="submit" class="Pr" onclick="ressetar()">voltar</button></a>
+</body>
+<div class="assinatura"></div>
+</html>
+<script>
+function proximaPagina() {
+    const resposta = document.querySelector('input[name="q1"]:checked');
+
+
+
+    let total = Number(localStorage.getItem("pontuacao")) || 0;
+    total += Number(resposta.value);
+
+    localStorage.setItem("pontuacao", total);
+
+    window.location.href = "Resultado.html";
+
+    
+}
+function ressetar(){
+    localStorage.removeItem("pontuacao");
+}
+</script>
+<link rel="stylesheet" href="Quiz4.css">

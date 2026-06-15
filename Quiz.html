@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+</head>
+
+<body>
+    <div class="P">
+        <div class="T">1. O que significa ter responsabilidade ambiental? </div>
+        <label class="R"><input type="radio" name="q1" value="0">A) Gastar toda a água e energia que quiser</label>
+        <label class="R"><input type="radio" name="q1" value="1">B) Cuidar da natureza para que ela continue saudável
+            para as pessoas e os animais </label>
+        <label class="R"><input type="radio" name="q1" value="0">C) Jogar lixo só no rio porque a água leva embora
+        </label>
+        <label class="R"><input type="radio" name="q1" value="0">D) Plantar árvores só quando alguém manda</label>
+
+
+
+
+
+
+    </div>
+    <a href="Quiz2.html"><button  type="submit" class="Pr" onclick="proximaPagina()">Proximo</button></a>
+    <a href="inicio.html"><button  type="submit" class="Pr" onclick="ressetar()">voltar</button></a>
+</body>
+<div class="assinatura"></div>
+</html>
+<link rel="stylesheet" href="Quiz.css">
+<script>
+function proximaPagina() {
+    const resposta = document.querySelector('input[name="q1"]:checked');
+
+
+
+    let total = Number(localStorage.getItem("pontuacao")) || 0;
+    total += Number(resposta.value);
+
+    localStorage.setItem("pontuacao", total);
+
+    window.location.href = "Quiz2.html";
+}
+function ressetar(){
+    localStorage.removeItem("pontuacao");
+}
+</script>
+
+
+
+
+

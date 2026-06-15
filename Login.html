@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro forte</title>
+
+</head>
+
+<body class="Login">
+
+    <main class="base">
+
+
+        <div>
+            <h1>Login</h1>
+        </div>
+        <div class="input-box">
+            <input placeholder="Usuario" id="nome">
+            <i class="bx bxs-user"></i>
+        </div>
+
+        <div class="input-box">
+            <input placeholder="Senha" type="password" id="senha">
+            <i class="bx bxs-lock-alt"></i>
+        </div>
+
+
+
+        <a href="inicio.html"><button id="btnLogin" onlock="login()" disabled class="button1">Login</button></a>
+
+<div class="cadastrar">Não tem uma conta?<a href="Cadastro.html">Cadastre-se</a></div>
+<a href="inicio.html"><button class="button2">Voltar</button></a>
+    </main>
+
+</body>
+
+<div class="assinatura">@Agrinho2026</div>
+
+</html>
+<script>
+    // Função para validar se todos os campos estão corretos
+    function validarCampos() {
+        const nome = document.getElementById("nome").value.trim();
+        const senha = document.getElementById("senha").value.trim();
+        const btn = document.getElementById("btnLogin");
+
+        // Checa se nome, email (com @) e senha estão preenchidos corretamente
+        if (nome !== "" && email.includes("@") && senha !== "") {
+            btn.disabled = false;  // Ativa o botão
+        } else {
+            btn.disabled = true;   // Desativa o botão
+        }
+    }
+
+    // Ativa a validação a cada digitação
+    document.getElementById("nome").addEventListener("input", validarCampos);
+    document.getElementById("senha").addEventListener("input", validarCampos);
+
+    // Função do cadastro
+    function login() {
+        const nome = document.getElementById("nome").value.trim();
+        const senha = document.getElementById("senha").value.trim();
+
+    }
+
+
+
+
+</script>
+
+
+
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+<link rel="stylesheet" href="login.css">

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+</head>
+
+<body>
+    <div class="P">
+        <div class="T">3. Por que é importante economizar água na roça e em casa?</div>
+        <label class="R"><input type="radio" name="q1" value="0">A) Porque a água é infinita</label>
+        <label class="R"><input type="radio" name="q1" value="1"> B) Porque a água limpa é um bem precioso e nem sempre temos o suficiente </label>
+        <label class="R"><input type="radio" name="q1" value="0">C) Porque a água só serve para beber
+        </label>
+        <label class="R"><input type="radio" name="q1" value="0"> D) Porque chove todo dia</label>
+
+
+
+
+
+
+    </div>
+     <a href="Quiz4.html"><button  type="submit" class="Pr" onclick="proximaPagina()">Proximo</button></a>
+    <a href="inicio.html"><button  type="submit" class="Pr" onclick="ressetar()">voltar</button></a>
+</body>
+<div class="assinatura"></div>
+</html>
+<script>
+function proximaPagina() {
+    const resposta = document.querySelector('input[name="q1"]:checked');
+
+
+
+    let total = Number(localStorage.getItem("pontuacao")) || 0;
+    total += Number(resposta.value);
+
+    localStorage.setItem("pontuacao", total);
+
+    window.location.href = "Quiz4.html";
+}
+function ressetar(){
+    localStorage.removeItem("pontuacao");
+}
+</script>
+<link rel="stylesheet" href="Quiz3.css">

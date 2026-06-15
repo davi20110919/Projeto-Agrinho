@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+</head>
+
+<body>
+    <div id="resultado" class="resultado">
+    
+</div>   
+
+    <a href="Quiz.html"><button type="submit" class="Pr" onclick="ressetar()">Tentar de Novamente</button></a>
+    <a href="inicio.html"><button  type="submit" class="Pr" onclick="ressetar()">voltar</button></a>
+</body>
+<div class="assinatura"></div>
+</html>
+<script>
+const total = Number(localStorage.getItem("pontuacao")) || 0;
+    
+
+
+document.getElementById("resultado").innerHTML =
+    `<p>Pontuação final: ${total} pontos
+         </p>`;
+   
+function ressetar(){
+    localStorage.removeItem("pontuacao");
+}
+</script>
+<link rel="stylesheet" href="Resultado.css">

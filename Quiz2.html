@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+</head>
+
+<body>
+    <div class="P">
+        <div class="T">2. Qual é a atitude mais responsável com o lixo? </div>
+        <label class="R"><input type="radio" name="q1" value="0">A) Jogar tudo junto no mesmo saco</label>
+        <label class="R"><input type="radio" name="q1" value="1">B) Separar o lixo reciclável (papel, plástico, metal
+            e vidro) </label>
+        <label class="R"><input type="radio" name="q1" value="0"C)>C) Queimar o lixo no quintal
+        </label>
+        <label class="R"><input type="radio" name="q1" value="0"D)>D) Jogar o lixo na estrada
+
+</label>
+
+
+
+
+
+
+    </div>
+    <a href="Quiz3.html"><button type="submit" class="Pr" onclick="proximaPagina()">Proximo</button></a>
+<a href="inicio.html"><button  type="submit" class="Pr" onclick="ressetar()">voltar</button></a>
+</body>
+<div class="assinatura"></div>
+<script>
+function proximaPagina() {
+    const resposta = document.querySelector('input[name="q1"]:checked');
+
+
+
+    let total = Number(localStorage.getItem("pontuacao")) || 0;
+    total += Number(resposta.value);
+
+    localStorage.setItem("pontuacao", total);
+
+    window.location.href = "Quiz3.html";
+}
+function ressetar(){
+    localStorage.removeItem("pontuacao");
+}
+</script>
+
+</html>
+<link rel="stylesheet" href="Quiz2.css">
+<link rel="script" href="Quiz.html"

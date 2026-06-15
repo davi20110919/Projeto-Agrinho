@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+</head>
+
+<body>
+    <div class="P">
+        <div class="T">4. O que podemos fazer para proteger o solo da erosão?</div>
+        <label class="R"><input type="radio" name="q1" value="0">A) Deixar a terra descoberta o tempo todo</label>
+        <label class="R"><input type="radio" name="q1" value="1">B) Plantar árvores, usar cobertura vegetal e fazer
+            terraceamento </label>
+        <label class="R"><input type="radio" name="q1" value="0">C) Jogar agrotóxico em excesso
+        </label>
+        <label class="R"><input type="radio" name="q1" value="0">D) Tirar todas as pedras do terreno</label>
+
+
+
+
+
+
+    </div>
+    <a href="Quiz5.html"><button type="submit" class="Pr" onclick="proximaPagina()">Proximo</button></a>
+<a href="inicio.html"><button  type="submit" class="Pr" onclick="ressetar()">voltar</button></a>
+</body>
+<div class="assinatura"></div>
+
+</html>
+<script>
+function proximaPagina() {
+    const resposta = document.querySelector('input[name="q1"]:checked');
+
+
+
+    let total = Number(localStorage.getItem("pontuacao")) || 0;
+    total += Number(resposta.value);
+
+    localStorage.setItem("pontuacao", total);
+
+    window.location.href = "Quiz5.html";
+}
+function ressetar(){
+    localStorage.removeItem("pontuacao");
+}
+</script>
+<link rel="stylesheet" href="Quiz4.css">
